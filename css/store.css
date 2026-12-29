@@ -1,0 +1,65 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background-color: #f4f6f9;
+    color: #1f2937;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.product1 {
+    max-width: 350px;
+    margin: 0 auto;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+}
+
+.product1 h1 {
+    margin: 0 0 12px;
+    color: #111827;
+    font-size: 28px;
+}
+
+.product1 p {
+    margin: 0 0 14px;
+    color: #4b5563;
+    font-size: 16px;
+}
+
+/* تمييز سطر السعر عن الوصف */
+.product1 p:nth-of-type(2) {
+    color: #0f766e;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.product1 ul {
+    margin: 0 0 22px;
+    padding-left: 22px;
+}
+
+.product1 li {
+    margin-bottom: 8px;
+    color: #374151;
+}
+
+.product1 button {
+    padding: 12px 20px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.product1 button:hover {
+    background-color: #1d4ed8;
+}
